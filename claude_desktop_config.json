@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "gsheets": {
+      "command": "uv",
+      "args": [
+        "run",
+        "/FULL/PATH/TO/gsheets-mcp-server/gsheets_server.py"
+      ],
+      "env": {
+        "GOOGLE_CREDENTIALS_PATH": "/FULL/PATH/TO/gsheets-mcp-server/credentials.json"
+      }
+    }
+  }
+}
